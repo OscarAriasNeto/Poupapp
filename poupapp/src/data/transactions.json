@@ -1,0 +1,20 @@
+[
+  {
+    "id": "t1",
+    "date": "2025-11-01",
+    "description": "Compra supermercado",
+    "amount": -120.5,
+    "accountId": "a1",
+    "category": "Alimentação",
+    "type": "expense"
+  },
+  {
+    "id": "t2",
+    "date": "2025-11-02",
+    "description": "Salário",
+    "amount": 2500,
+    "accountId": "a1",
+    "category": "Renda",
+    "type": "income"
+  }
+]

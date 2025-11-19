@@ -1,0 +1,16 @@
+[
+  {
+    "id": "a1",
+    "name": "Conta Corrente",
+    "bank": "Banco Exemplo",
+    "balance": 1500.75,
+    "currency": "BRL"
+  },
+  {
+    "id": "a2",
+    "name": "Poupança",
+    "bank": "Banco Exemplo",
+    "balance": 5000,
+    "currency": "BRL"
+  }
+]
